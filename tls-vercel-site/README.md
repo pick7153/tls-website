@@ -14,7 +14,7 @@ This is a Vercel-ready Next.js website for Transformative Leadership Solutions.
 Open `app/page.jsx` and replace:
 
 ```js
-const BOOKING_LINK = "https://calendly.com/your-link/consultation";
+const BOOKING_LINK = "https://calendly.com/michaelpicket/consultation";
 ```
 
 with your real Calendly, TidyCal, Google Calendar appointment schedule, or other booking link.
